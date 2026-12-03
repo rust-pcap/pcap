@@ -397,6 +397,10 @@ mod tests {
                 sink.send(vec![1, 2, 3, 4]).await,
                 Err(Error::IoError(io::ErrorKind::BrokenPipe))
             );
+            assert_eq!(
+                Pin::new(&mut sink).start_send(vec![1, 2, 3, 4]),
+                Err(Error::IoError(io::ErrorKind::BrokenPipe))
+            );
             assert!(sink.packet.is_none());
         }
 

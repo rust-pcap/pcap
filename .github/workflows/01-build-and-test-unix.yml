@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - if: ${{ contains(inputs.os, 'ubuntu') }}
-        run: sudo apt-get install libpcap-dev
+        run: sudo apt-get update && sudo apt-get install libpcap-dev
       - if: ${{ contains(inputs.os, 'macos') }}
         run: brew install libpcap
       - run: |

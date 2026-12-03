@@ -36,11 +36,15 @@ jobs:
       # Secrets are not passed to workflows that are triggered by a pull request from a fork.
       # https://docs.github.com/actions/automating-your-workflow-with-github-actions/creating-and-using-encrypted-secrets
       - if: inputs.npcap != 'none' && github.event_name != 'pull_request'
+        shell: pwsh
         run: |
+          $ErrorActionPreference = 'Stop'
           $SecPassword = ConvertTo-SecureString "${{ secrets.NPCAP_OEM_PASSWORD }}" -AsPlainText -Force
           $CredObject = New-Object System.Management.Automation.PSCredential ("${{ secrets.NPCAP_OEM_USERNAME }}", $SecPassword)
           Invoke-WebRequest -Uri "https://npcap.com/oem/dist/npcap-${{ inputs.npcap }}-oem.exe" -OutFile C:/npcap-oem.exe -Credential $CredObject
-          C:/npcap-oem.exe /S
+          $p = Start-Process -FilePath C:/npcap-oem.exe -ArgumentList '/S' -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "Npcap install failed: $($p.ExitCode)" }
+          if (-not (Test-Path C:\Windows\System32\Npcap\wpcap.dll)) { throw "Npcap DLL missing after install" }
       - run: |
           rustup update --no-self-update ${{ inputs.toolchain }}
           rustup override set ${{ inputs.toolchain }}
