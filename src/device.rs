@@ -790,6 +790,9 @@ mod tests {
 
         let address = unsafe { Address::new(&pcap_addr) };
         assert!(address.is_none());
+
+        let address = unsafe { Address::new_vec(&pcap_addr) };
+        assert!(address.is_empty());
     }
 
     #[test]
