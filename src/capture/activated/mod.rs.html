@@ -7,7 +7,7 @@
     <body>
         <div class="container">
     <nav class="breadcrumb is-right" aria-label="breadcrumbs">
-        <ul><li><a href="../../../index.html">top_level</a></li><li><a href="./index.html">src&#x2F;capture&#x2F;activated</a></li><li class="is-active"><a href="#">mod.rs</a></li>
+        <ul><li><a href="../../../index.html">top_level</a></li><li><a href="./index.html">src/capture/activated</a></li><li class="is-active"><a href="#">mod.rs</a></li>
         </ul>
     </nav>
     <nav class="level">
@@ -15,7 +15,7 @@
         <div>
             <p class="heading">Lines</p>
             <p class="title has-text-success">
-                <abbr title="256 / 256">100 %</abbr></p>
+                <abbr title="262 / 262">100.0 %</abbr></p>
         </div>
     </div>
 
@@ -620,7 +620,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Packet statistics for a capture</pre>
+                <pre class="has-background-white py-0 px-2">/// Packet statistics for a capture</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -652,7 +652,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Number of packets received</pre>
+                <pre class="has-background-white py-0 px-2">    /// Number of packets received</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -684,7 +684,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Number of packets dropped because there was no room in the operating system&#x27;s buffer when</pre>
+                <pre class="has-background-white py-0 px-2">    /// Number of packets dropped because there was no room in the operating system&#39;s buffer when</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -700,7 +700,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; they arrived, because packets weren&#x27;t being read fast enough</pre>
+                <pre class="has-background-white py-0 px-2">    /// they arrived, because packets weren&#39;t being read fast enough</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -732,7 +732,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Number of packets dropped by the network interface or its driver</pre>
+                <pre class="has-background-white py-0 px-2">    /// Number of packets dropped by the network interface or its driver</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -988,7 +988,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; The direction of packets to be captured. Use with `Capture::direction`.</pre>
+                <pre class="has-background-white py-0 px-2">/// The direction of packets to be captured. Use with `Capture::direction`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1020,7 +1020,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Capture packets received by or sent by the device. This is the default.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Capture packets received by or sent by the device. This is the default.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1052,7 +1052,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Only capture packets received by the device.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Only capture packets received by the device.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1084,7 +1084,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Only capture packets sent by the device.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Only capture packets sent by the device.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1148,7 +1148,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F;# Activated captures include `Capture&lt;Active&gt;` and `Capture&lt;Offline&gt;`.</pre>
+                <pre class="has-background-white py-0 px-2">///# Activated captures include `Capture&lt;Active&gt;` and `Capture&lt;Offline&gt;`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1180,7 +1180,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; List the datalink types that this captured device supports.</pre>
+                <pre class="has-background-white py-0 px-2">    /// List the datalink types that this captured device supports.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1366,13 +1366,13 @@
                 <a href="#84">84</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="1">
+                1
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                )</pre>
+                <pre class="has-background-success-light py-0 px-2">                )</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1484,7 +1484,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set the datalink type for the current capture handle.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set the datalink type for the current capture handle.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1564,7 +1564,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Get the current datalink type for this capture handle.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Get the current datalink type for this capture handle.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1644,7 +1644,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Get the snapshot length, that is the maximum number of bytes captured from each packet.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Get the snapshot length, that is the maximum number of bytes captured from each packet.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1660,7 +1660,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1676,7 +1676,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; For a `Capture&lt;Offline&gt;` this is the length the savefile was recorded with, except that a</pre>
+                <pre class="has-background-white py-0 px-2">    /// For a `Capture&lt;Offline&gt;` this is the length the savefile was recorded with, except that a</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1692,7 +1692,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; header claiming zero, or a length too large for an `i32`, is replaced with the largest</pre>
+                <pre class="has-background-white py-0 px-2">    /// header claiming zero, or a length too large for an `i32`, is replaced with the largest</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1708,7 +1708,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; length the link-layer type can produce.</pre>
+                <pre class="has-background-white py-0 px-2">    /// length the link-layer type can produce.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1788,7 +1788,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Create a `Savefile` context for recording captured packets using this `Capture`&#x27;s</pre>
+                <pre class="has-background-white py-0 px-2">    /// Create a `Savefile` context for recording captured packets using this `Capture`&#39;s</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1804,7 +1804,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; configurations.</pre>
+                <pre class="has-background-white py-0 px-2">    /// configurations.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1820,7 +1820,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1836,7 +1836,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; On Windows a path outside ASCII needs `init(CharEncoding::Utf8)` first. The path always</pre>
+                <pre class="has-background-white py-0 px-2">    /// On Windows a path outside ASCII needs `init(CharEncoding::Utf8)` first. The path always</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1852,7 +1852,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; reaches libpcap as UTF-8, but until that call libpcap reads it in the local code page,</pre>
+                <pre class="has-background-white py-0 px-2">    /// reaches libpcap as UTF-8, but until that call libpcap reads it in the local code page,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1868,7 +1868,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; which on most systems is not UTF-8: the name gets mangled and the file lands elsewhere.</pre>
+                <pre class="has-background-white py-0 px-2">    /// which on most systems is not UTF-8: the name gets mangled and the file lands elsewhere.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1942,13 +1942,13 @@
                 <a href="#120">120</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="13">
+                13
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        });</pre>
+                <pre class="has-background-success-light py-0 px-2">        });</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1991,8 +1991,8 @@
             </div>
             <div
                 class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="13">
-                13
+                role="cell" aria-label="12">
+                12
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
@@ -2060,7 +2060,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Create a `Savefile` context for recording captured packets using this `Capture`&#x27;s</pre>
+                <pre class="has-background-white py-0 px-2">    /// Create a `Savefile` context for recording captured packets using this `Capture`&#39;s</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2076,7 +2076,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; configurations. The output is written to a raw file descriptor which is opened in `&quot;w&quot;`</pre>
+                <pre class="has-background-white py-0 px-2">    /// configurations. The output is written to a raw file descriptor which is opened in `&quot;w&quot;`</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2092,7 +2092,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; mode.</pre>
+                <pre class="has-background-white py-0 px-2">    /// mode.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2108,7 +2108,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2124,7 +2124,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Safety</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Safety</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2140,7 +2140,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2156,7 +2156,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Unsafe, because the returned Savefile assumes it is the sole owner of the file descriptor.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Unsafe, because the returned Savefile assumes it is the sole owner of the file descriptor.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2204,7 +2204,7 @@
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">        unsafe { open_raw_fd(fd, b&#x27;w&#x27;) }.and_then(|file| {</pre>
+                <pre class="has-background-success-light py-0 px-2">        unsafe { open_raw_fd(fd, b&#39;w&#39;) }.and_then(|file| {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2246,13 +2246,13 @@
                 <a href="#139">139</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="1">
+                1
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            });</pre>
+                <pre class="has-background-success-light py-0 px-2">            });</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2380,7 +2380,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Reopen a `Savefile` context for recording captured packets using this `Capture`&#x27;s</pre>
+                <pre class="has-background-white py-0 px-2">    /// Reopen a `Savefile` context for recording captured packets using this `Capture`&#39;s</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2396,7 +2396,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; configurations. This is similar to `savefile()` but does not create the file if it</pre>
+                <pre class="has-background-white py-0 px-2">    /// configurations. This is similar to `savefile()` but does not create the file if it</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2412,7 +2412,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; does  not exist and, if it does already exist, and is a pcap file with the same</pre>
+                <pre class="has-background-white py-0 px-2">    /// does  not exist and, if it does already exist, and is a pcap file with the same</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2428,7 +2428,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; byte order as the host opening the file, and has the same timestamp precision,</pre>
+                <pre class="has-background-white py-0 px-2">    /// byte order as the host opening the file, and has the same timestamp precision,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2444,7 +2444,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; link-layer header type,  and  snapshot length as p, it will write new packets</pre>
+                <pre class="has-background-white py-0 px-2">    /// link-layer header type,  and  snapshot length as p, it will write new packets</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2460,7 +2460,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; at the end of the file.</pre>
+                <pre class="has-background-white py-0 px-2">    /// at the end of the file.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2476,7 +2476,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2492,7 +2492,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; On Windows a path outside ASCII needs `init(CharEncoding::Utf8)` first. The path always</pre>
+                <pre class="has-background-white py-0 px-2">    /// On Windows a path outside ASCII needs `init(CharEncoding::Utf8)` first. The path always</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2508,7 +2508,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; reaches libpcap as UTF-8, but until that call libpcap reads it in the local code page,</pre>
+                <pre class="has-background-white py-0 px-2">    /// reaches libpcap as UTF-8, but until that call libpcap reads it in the local code page,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2524,7 +2524,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; which on most systems is not UTF-8: the name gets mangled and the file lands elsewhere.</pre>
+                <pre class="has-background-white py-0 px-2">    /// which on most systems is not UTF-8: the name gets mangled and the file lands elsewhere.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2694,13 +2694,13 @@
                 <a href="#167">167</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="3">
+                3
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        });</pre>
+                <pre class="has-background-success-light py-0 px-2">        });</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2743,8 +2743,8 @@
             </div>
             <div
                 class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="3">
-                3
+                role="cell" aria-label="2">
+                2
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
@@ -2812,7 +2812,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set the direction of the capture</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set the direction of the capture</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2870,13 +2870,13 @@
                 <a href="#178">178</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="2">
+                2
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        })</pre>
+                <pre class="has-background-success-light py-0 px-2">        })</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2924,7 +2924,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Blocks until a packet is returned from the capture handle or an error occurs.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Blocks until a packet is returned from the capture handle or an error occurs.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2940,7 +2940,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2956,7 +2956,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; pcap captures packets and places them into a buffer which this function reads</pre>
+                <pre class="has-background-white py-0 px-2">    /// pcap captures packets and places them into a buffer which this function reads</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2972,7 +2972,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; from.</pre>
+                <pre class="has-background-white py-0 px-2">    /// from.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2988,7 +2988,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3004,7 +3004,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Warning</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Warning</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3020,7 +3020,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3036,7 +3036,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; This buffer has a finite length, so if the buffer fills completely new</pre>
+                <pre class="has-background-white py-0 px-2">    /// This buffer has a finite length, so if the buffer fills completely new</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3052,7 +3052,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; packets will be discarded temporarily. This means that in realtime situations,</pre>
+                <pre class="has-background-white py-0 px-2">    /// packets will be discarded temporarily. This means that in realtime situations,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3068,7 +3068,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; you probably want to minimize the time between calls to next_packet() method.</pre>
+                <pre class="has-background-white py-0 px-2">    /// you probably want to minimize the time between calls to next_packet() method.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3084,7 +3084,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; In high traffic situations, consider [`Self::dispatch()`] instead, which</pre>
+                <pre class="has-background-white py-0 px-2">    /// In high traffic situations, consider [`Self::dispatch()`] instead, which</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3100,7 +3100,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; processes a whole batch of packets per call.</pre>
+                <pre class="has-background-white py-0 px-2">    /// processes a whole batch of packets per call.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3116,7 +3116,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3132,7 +3132,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; A savefile that has run out gives [`Error::NoMorePackets`], and a capture stopped with</pre>
+                <pre class="has-background-white py-0 px-2">    /// A savefile that has run out gives [`Error::NoMorePackets`], and a capture stopped with</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3148,7 +3148,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; [`BreakLoop::breakloop`] gives [`ErrorCode::Break`](crate::ErrorCode::Break). A savefile</pre>
+                <pre class="has-background-white py-0 px-2">    /// [`BreakLoop::breakloop`] gives [`ErrorCode::Break`](crate::ErrorCode::Break). A savefile</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3164,7 +3164,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; stopped rather than read to the end cannot be told from one that ended, as libpcap reports</pre>
+                <pre class="has-background-white py-0 px-2">    /// stopped rather than read to the end cannot be told from one that ended, as libpcap reports</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3180,7 +3180,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; both alike.</pre>
+                <pre class="has-background-white py-0 px-2">    /// both alike.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3196,7 +3196,7 @@
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">    pub fn next_packet(&amp;mut self) -&gt; Result&lt;Packet&lt;&#x27;_&gt;, Error&gt; {</pre>
+                <pre class="has-background-success-light py-0 px-2">    pub fn next_packet(&amp;mut self) -&gt; Result&lt;Packet&lt;&#39;_&gt;, Error&gt; {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3308,7 +3308,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                    &#x2F;&#x2F; packet was read without issue</pre>
+                <pre class="has-background-white py-0 px-2">                    // packet was read without issue</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3436,7 +3436,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                    &#x2F;&#x2F; packets are being read from a live capture and the</pre>
+                <pre class="has-background-white py-0 px-2">                    // packets are being read from a live capture and the</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3452,7 +3452,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                    &#x2F;&#x2F; timeout expired</pre>
+                <pre class="has-background-white py-0 px-2">                    // timeout expired</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3516,7 +3516,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                    &#x2F;&#x2F; an error occured while reading the packet</pre>
+                <pre class="has-background-white py-0 px-2">                    // an error occured while reading the packet</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3580,7 +3580,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                    &#x2F;&#x2F; either a savefile ran out or the loop was stopped; libpcap answers -2 for</pre>
+                <pre class="has-background-white py-0 px-2">                    // either a savefile ran out or the loop was stopped; libpcap answers -2 for</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3596,7 +3596,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                    &#x2F;&#x2F; both, and an interface has no end to reach</pre>
+                <pre class="has-background-white py-0 px-2">                    // both, and an interface has no end to reach</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3708,7 +3708,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                &#x2F;&#x2F; GRCOV_EXCL_START</pre>
+                <pre class="has-background-white py-0 px-2">                // GRCOV_EXCL_START</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3740,7 +3740,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                    &#x2F;&#x2F; libpcap only defines codes &gt;=1, 0, -1, and -2</pre>
+                <pre class="has-background-white py-0 px-2">                    // libpcap only defines codes &gt;=1, 0, -1, and -2</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3772,7 +3772,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                } &#x2F;&#x2F; GRCOV_EXCL_STOP</pre>
+                <pre class="has-background-white py-0 px-2">                } // GRCOV_EXCL_STOP</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3852,7 +3852,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Return an iterator that call [`Self::next_packet()`] forever. Require a [`PacketCodec`]</pre>
+                <pre class="has-background-white py-0 px-2">    /// Return an iterator that call [`Self::next_packet()`] forever. Require a [`PacketCodec`]</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4012,7 +4012,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            &#x2F;&#x2F; Actually passing 0 down to pcap_loop would mean read forever.</pre>
+                <pre class="has-background-white py-0 px-2">            // Actually passing 0 down to pcap_loop would mean read forever.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4028,7 +4028,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            &#x2F;&#x2F; We interpret it as &quot;read nothing&quot;, so we just succeed immediately.</pre>
+                <pre class="has-background-white py-0 px-2">            // We interpret it as &quot;read nothing&quot;, so we just succeed immediately.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4230,13 +4230,13 @@
                 <a href="#263">263</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="7">
-                7
+                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
+                role="cell" aria-label="no coverage">
+                
             </div>
-            <div class="column has-background-success-light p-0"
+            <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">        let return_code = unsafe {</pre>
+                <pre class="has-background-white py-0 px-2">        let return_code = unsafe {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4326,13 +4326,13 @@
                 <a href="#269">269</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="7">
+                7
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            )</pre>
+                <pre class="has-background-success-light py-0 px-2">            )</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4524,7 +4524,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Process a batch of packets from the capture using `pcap_dispatch`.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Process a batch of packets from the capture using `pcap_dispatch`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4540,7 +4540,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4556,7 +4556,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Unlike [`Self::next_packet()`], which performs a system call for every packet, this</pre>
+                <pre class="has-background-white py-0 px-2">    /// Unlike [`Self::next_packet()`], which performs a system call for every packet, this</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4572,7 +4572,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; processes a whole buffer of packets in a single call, making packet loss less likely</pre>
+                <pre class="has-background-white py-0 px-2">    /// processes a whole buffer of packets in a single call, making packet loss less likely</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4588,7 +4588,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; in high traffic situations. Packets are still dropped when the buffer fills up between</pre>
+                <pre class="has-background-white py-0 px-2">    /// in high traffic situations. Packets are still dropped when the buffer fills up between</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4604,7 +4604,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; calls, so a busy interface also wants a larger [`Capture::buffer_size()`].</pre>
+                <pre class="has-background-white py-0 px-2">    /// calls, so a busy interface also wants a larger [`Capture::buffer_size()`].</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4620,7 +4620,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4636,7 +4636,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; At most `count` packets are processed. `None` processes all the packets received in</pre>
+                <pre class="has-background-white py-0 px-2">    /// At most `count` packets are processed. `None` processes all the packets received in</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4652,7 +4652,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; one buffer when reading a live capture, or all the packets in the file when reading</pre>
+                <pre class="has-background-white py-0 px-2">    /// one buffer when reading a live capture, or all the packets in the file when reading</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4668,7 +4668,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; a savefile.</pre>
+                <pre class="has-background-white py-0 px-2">    /// a savefile.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4684,7 +4684,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4700,7 +4700,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Unlike [`Self::for_each()`], this does not block until `count` packets have been</pre>
+                <pre class="has-background-white py-0 px-2">    /// Unlike [`Self::for_each()`], this does not block until `count` packets have been</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4716,7 +4716,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; processed: it returns the number of packets processed as soon as one buffer has been</pre>
+                <pre class="has-background-white py-0 px-2">    /// processed: it returns the number of packets processed as soon as one buffer has been</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4732,7 +4732,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; handled, which may be zero if there are no more packets to read. Note that on most</pre>
+                <pre class="has-background-white py-0 px-2">    /// handled, which may be zero if there are no more packets to read. Note that on most</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4748,7 +4748,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; platforms the read timeout only starts once the first packet arrives, so a quiet live</pre>
+                <pre class="has-background-white py-0 px-2">    /// platforms the read timeout only starts once the first packet arrives, so a quiet live</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4764,7 +4764,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; capture can block instead of returning zero.</pre>
+                <pre class="has-background-white py-0 px-2">    /// capture can block instead of returning zero.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4860,7 +4860,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            &#x2F;&#x2F; What passing 0 down to pcap_dispatch means depends on the libpcap version.</pre>
+                <pre class="has-background-white py-0 px-2">            // What passing 0 down to pcap_dispatch means depends on the libpcap version.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4876,7 +4876,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            &#x2F;&#x2F; We interpret it as &quot;read nothing&quot;, so we just succeed immediately.</pre>
+                <pre class="has-background-white py-0 px-2">            // We interpret it as &quot;read nothing&quot;, so we just succeed immediately.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5078,13 +5078,13 @@
                 <a href="#316">316</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="7">
-                7
+                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
+                role="cell" aria-label="no coverage">
+                
             </div>
-            <div class="column has-background-success-light p-0"
+            <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">        let return_code = unsafe {</pre>
+                <pre class="has-background-white py-0 px-2">        let return_code = unsafe {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5174,13 +5174,13 @@
                 <a href="#322">322</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="7">
+                7
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            )</pre>
+                <pre class="has-background-success-light py-0 px-2">            )</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5260,7 +5260,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; A successful pcap_dispatch returns the number of packets processed, not 0 like</pre>
+                <pre class="has-background-white py-0 px-2">        // A successful pcap_dispatch returns the number of packets processed, not 0 like</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5276,7 +5276,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; pcap_loop.</pre>
+                <pre class="has-background-white py-0 px-2">        // pcap_loop.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5404,7 +5404,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Returns a thread-safe `BreakLoop` handle for calling pcap_breakloop() on an active capture.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Returns a thread-safe `BreakLoop` handle for calling pcap_breakloop() on an active capture.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5420,7 +5420,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5436,7 +5436,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Example</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Example</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5452,7 +5452,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5468,7 +5468,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; ```no_run</pre>
+                <pre class="has-background-white py-0 px-2">    /// ```no_run</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5484,7 +5484,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; &#x2F;&#x2F; Using an active capture</pre>
+                <pre class="has-background-white py-0 px-2">    /// // Using an active capture</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5500,7 +5500,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; use pcap::Device;</pre>
+                <pre class="has-background-white py-0 px-2">    /// use pcap::Device;</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5516,7 +5516,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5532,7 +5532,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let mut cap = Device::lookup().unwrap().unwrap().open().unwrap();</pre>
+                <pre class="has-background-white py-0 px-2">    /// let mut cap = Device::lookup().unwrap().unwrap().open().unwrap();</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5548,7 +5548,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5564,7 +5564,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let break_handle = cap.breakloop_handle();</pre>
+                <pre class="has-background-white py-0 px-2">    /// let break_handle = cap.breakloop_handle();</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5580,7 +5580,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5596,7 +5596,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let capture_thread = std::thread::spawn(move || {</pre>
+                <pre class="has-background-white py-0 px-2">    /// let capture_thread = std::thread::spawn(move || {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5612,7 +5612,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;     while let Ok(packet) = cap.next_packet() {</pre>
+                <pre class="has-background-white py-0 px-2">    ///     while let Ok(packet) = cap.next_packet() {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5628,7 +5628,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;         println!(&quot;received packet! {:?}&quot;, packet);</pre>
+                <pre class="has-background-white py-0 px-2">    ///         println!(&quot;received packet! {:?}&quot;, packet);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5644,7 +5644,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;     }</pre>
+                <pre class="has-background-white py-0 px-2">    ///     }</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5660,7 +5660,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; });</pre>
+                <pre class="has-background-white py-0 px-2">    /// });</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5676,7 +5676,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5692,7 +5692,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; &#x2F;&#x2F; Send break_handle to a separate thread (e.g. user input, signal handler, etc.)</pre>
+                <pre class="has-background-white py-0 px-2">    /// // Send break_handle to a separate thread (e.g. user input, signal handler, etc.)</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5708,7 +5708,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; std::thread::spawn(move || {</pre>
+                <pre class="has-background-white py-0 px-2">    /// std::thread::spawn(move || {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5724,7 +5724,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;     std::thread::sleep(std::time::Duration::from_secs(1));</pre>
+                <pre class="has-background-white py-0 px-2">    ///     std::thread::sleep(std::time::Duration::from_secs(1));</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5740,7 +5740,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;     break_handle.breakloop();</pre>
+                <pre class="has-background-white py-0 px-2">    ///     break_handle.breakloop();</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5756,7 +5756,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; });</pre>
+                <pre class="has-background-white py-0 px-2">    /// });</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5772,7 +5772,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5788,7 +5788,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; capture_thread.join().unwrap();</pre>
+                <pre class="has-background-white py-0 px-2">    /// capture_thread.join().unwrap();</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5804,7 +5804,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; ```</pre>
+                <pre class="has-background-white py-0 px-2">    /// ```</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5916,7 +5916,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Compiles the string into a filter program using `pcap_compile`.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Compiles the string into a filter program using `pcap_compile`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6086,13 +6086,13 @@
                 <a href="#379">379</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="11">
+                11
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">                0,</pre>
+                <pre class="has-background-success-light py-0 px-2">                0,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6102,13 +6102,13 @@
                 <a href="#380">380</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="11">
+                11
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            );</pre>
+                <pre class="has-background-success-light py-0 px-2">            );</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6188,7 +6188,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Sets the filter on the capture using the given BPF program string. Internally this is</pre>
+                <pre class="has-background-white py-0 px-2">    /// Sets the filter on the capture using the given BPF program string. Internally this is</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6204,7 +6204,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; compiled using `pcap_compile()`. `optimize` controls whether optimization on the resulting</pre>
+                <pre class="has-background-white py-0 px-2">    /// compiled using `pcap_compile()`. `optimize` controls whether optimization on the resulting</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6220,7 +6220,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; code is performed</pre>
+                <pre class="has-background-white py-0 px-2">    /// code is performed</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6236,7 +6236,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6252,7 +6252,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; See &lt;http:&#x2F;&#x2F;biot.com&#x2F;capstats&#x2F;bpf.html&gt; for more information about this syntax.</pre>
+                <pre class="has-background-white py-0 px-2">    /// See &lt;http://biot.com/capstats/bpf.html&gt; for more information about this syntax.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6364,7 +6364,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Get capture statistics about this capture. The values represent packet statistics from the</pre>
+                <pre class="has-background-white py-0 px-2">    /// Get capture statistics about this capture. The values represent packet statistics from the</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6380,7 +6380,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; start of the run to the time of the call.</pre>
+                <pre class="has-background-white py-0 px-2">    /// start of the run to the time of the call.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6396,7 +6396,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6412,7 +6412,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; See &lt;https:&#x2F;&#x2F;www.tcpdump.org&#x2F;manpages&#x2F;pcap_stats.3pcap.html&gt; for per-platform caveats about</pre>
+                <pre class="has-background-white py-0 px-2">    /// See &lt;https://www.tcpdump.org/manpages/pcap_stats.3pcap.html&gt; for per-platform caveats about</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6428,7 +6428,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; how packet statistics are calculated.</pre>
+                <pre class="has-background-white py-0 px-2">    /// how packet statistics are calculated.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6503,8 +6503,8 @@
             </div>
             <div
                 class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="3">
-                3
+                role="cell" aria-label="1">
+                1
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
@@ -6588,7 +6588,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; Handler and its associated function let us create an extern &quot;C&quot; fn which dispatches to a normal</pre>
+                <pre class="has-background-white py-0 px-2">// Handler and its associated function let us create an extern &quot;C&quot; fn which dispatches to a normal</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6604,7 +6604,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; Rust FnMut, which may be a closure with a captured environment. The *only* purpose of this</pre>
+                <pre class="has-background-white py-0 px-2">// Rust FnMut, which may be a closure with a captured environment. The *only* purpose of this</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6620,7 +6620,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; generic parameter is to ensure that in Capture::pcap_loop that we pass the right function</pre>
+                <pre class="has-background-white py-0 px-2">// generic parameter is to ensure that in Capture::pcap_loop that we pass the right function</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6636,7 +6636,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; pointer and the right data pointer to pcap_loop.</pre>
+                <pre class="has-background-white py-0 px-2">// pointer and the right data pointer to pcap_loop.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7020,7 +7020,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            &#x2F;&#x2F; If our handler function panics, we need to prevent it from unwinding across the</pre>
+                <pre class="has-background-white py-0 px-2">            // If our handler function panics, we need to prevent it from unwinding across the</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7036,7 +7036,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            &#x2F;&#x2F; FFI boundary. If the handler panics we catch the unwind here, break out of</pre>
+                <pre class="has-background-white py-0 px-2">            // FFI boundary. If the handler panics we catch the unwind here, break out of</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7052,7 +7052,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            &#x2F;&#x2F; pcap_loop, and resume the unwind outside.</pre>
+                <pre class="has-background-white py-0 px-2">            // pcap_loop, and resume the unwind outside.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7292,7 +7292,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; BreakLoop can safely be sent to other threads such as signal handlers to abort</pre>
+                <pre class="has-background-white py-0 px-2">/// BreakLoop can safely be sent to other threads such as signal handlers to abort</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7308,7 +7308,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; blocking capture loops such as `Capture::next_packet` and `Capture::for_each`.</pre>
+                <pre class="has-background-white py-0 px-2">/// blocking capture loops such as `Capture::next_packet` and `Capture::for_each`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7324,7 +7324,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7340,7 +7340,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; See &lt;https:&#x2F;&#x2F;www.tcpdump.org&#x2F;manpages&#x2F;pcap_breakloop.3pcap.html&gt; for per-platform caveats about</pre>
+                <pre class="has-background-white py-0 px-2">/// See &lt;https://www.tcpdump.org/manpages/pcap_breakloop.3pcap.html&gt; for per-platform caveats about</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7356,7 +7356,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; how breakloop can wake up blocked threads.</pre>
+                <pre class="has-background-white py-0 px-2">/// how breakloop can wake up blocked threads.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7500,7 +7500,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Calls `pcap_breakloop` to make the blocking loop of a pcap capture return.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Calls `pcap_breakloop` to make the blocking loop of a pcap capture return.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7516,7 +7516,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The call is a no-op if the handle is invalid.</pre>
+                <pre class="has-background-white py-0 px-2">    /// The call is a no-op if the handle is invalid.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7532,7 +7532,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7548,7 +7548,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Safety</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Safety</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7564,7 +7564,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7580,7 +7580,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Can be called from any thread, but **must not** be used inside a</pre>
+                <pre class="has-background-white py-0 px-2">    /// Can be called from any thread, but **must not** be used inside a</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7596,7 +7596,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; signal handler unless the owning `Capture` is guaranteed to still</pre>
+                <pre class="has-background-white py-0 px-2">    /// signal handler unless the owning `Capture` is guaranteed to still</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7612,7 +7612,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; be alive.</pre>
+                <pre class="has-background-white py-0 px-2">    /// be alive.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7628,7 +7628,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7644,7 +7644,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The signal handler should defer the execution of `BreakLoop::breakloop()`</pre>
+                <pre class="has-background-white py-0 px-2">    /// The signal handler should defer the execution of `BreakLoop::breakloop()`</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7660,7 +7660,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; to a thread instead for safety.</pre>
+                <pre class="has-background-white py-0 px-2">    /// to a thread instead for safety.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7719,8 +7719,8 @@
             </div>
             <div
                 class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="4">
-                4
+                role="cell" aria-label="1">
+                1
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
@@ -7788,7 +7788,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Abstraction for writing pcap savefiles, which can be read afterwards via `Capture::from_file()`.</pre>
+                <pre class="has-background-white py-0 px-2">/// Abstraction for writing pcap savefiles, which can be read afterwards via `Capture::from_file()`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7868,7 +7868,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; Just like a Capture, a Savefile is safe to Send as it encapsulates the entire lifetime of</pre>
+                <pre class="has-background-white py-0 px-2">// Just like a Capture, a Savefile is safe to Send as it encapsulates the entire lifetime of</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7884,7 +7884,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; `raw::pcap_dumper_t *`, but it is not safe to Sync as libpcap does not promise thread-safe access</pre>
+                <pre class="has-background-white py-0 px-2">// `raw::pcap_dumper_t *`, but it is not safe to Sync as libpcap does not promise thread-safe access</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7900,7 +7900,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; to the same `raw::pcap_dumper_t *` from multiple threads.</pre>
+                <pre class="has-background-white py-0 px-2">// to the same `raw::pcap_dumper_t *` from multiple threads.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7964,7 +7964,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Write a packet to a capture file</pre>
+                <pre class="has-background-white py-0 px-2">    /// Write a packet to a capture file</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7980,7 +7980,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -7996,7 +7996,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; At most `packet.data.len()` bytes are written. A larger `caplen` in the header is capped</pre>
+                <pre class="has-background-white py-0 px-2">    /// At most `packet.data.len()` bytes are written. A larger `caplen` in the header is capped</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8012,7 +8012,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; to that, and `len` is raised to the number of bytes written if it is smaller.</pre>
+                <pre class="has-background-white py-0 px-2">    /// to that, and `len` is raised to the number of bytes written if it is smaller.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8028,7 +8028,7 @@
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">    pub fn write(&amp;mut self, packet: &amp;Packet&lt;&#x27;_&gt;) {</pre>
+                <pre class="has-background-success-light py-0 px-2">    pub fn write(&amp;mut self, packet: &amp;Packet&lt;&#39;_&gt;) {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8214,13 +8214,13 @@
                 <a href="#512">512</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="422">
-                422
+                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
+                role="cell" aria-label="no coverage">
+                
             </div>
-            <div class="column has-background-success-light p-0"
+            <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">        unsafe {</pre>
+                <pre class="has-background-white py-0 px-2">        unsafe {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8310,13 +8310,13 @@
                 <a href="#518">518</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="422">
-                422
+                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
+                role="cell" aria-label="no coverage">
+                
             </div>
-            <div class="column has-background-success-light p-0"
+            <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">        }</pre>
+                <pre class="has-background-white py-0 px-2">        }</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8364,7 +8364,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Flushes all the packets that haven&#x27;t been written to the savefile</pre>
+                <pre class="has-background-white py-0 px-2">    /// Flushes all the packets that haven&#39;t been written to the savefile</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8508,7 +8508,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Get the current offset of the savefile, that is the number of bytes written so far,</pre>
+                <pre class="has-background-white py-0 px-2">    /// Get the current offset of the savefile, that is the number of bytes written so far,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8524,7 +8524,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; including any that are still buffered</pre>
+                <pre class="has-background-white py-0 px-2">    /// including any that are still buffered</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8556,7 +8556,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Prior to 1.9.0 when `pcap_dump_ftell64` was introduced, the offset was only reported as</pre>
+                <pre class="has-background-white py-0 px-2">        // Prior to 1.9.0 when `pcap_dump_ftell64` was introduced, the offset was only reported as</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8572,7 +8572,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; a `long`. Where that is a 32-bit type, as it is on Windows, the call fails once the</pre>
+                <pre class="has-background-white py-0 px-2">        // a `long`. Where that is a 32-bit type, as it is on Windows, the call fails once the</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8588,7 +8588,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; savefile has grown past 2 GB.</pre>
+                <pre class="has-background-white py-0 px-2">        // savefile has grown past 2 GB.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8892,7 +8892,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Get the `FILE *` the savefile is being written to</pre>
+                <pre class="has-background-white py-0 px-2">    /// Get the `FILE *` the savefile is being written to</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8908,7 +8908,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8924,7 +8924,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; This is not available on Windows, where wpcap may be linked against a different C runtime</pre>
+                <pre class="has-background-white py-0 px-2">    /// This is not available on Windows, where wpcap may be linked against a different C runtime</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8940,7 +8940,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; than its caller and the `FILE *` would belong to the wrong one.</pre>
+                <pre class="has-background-white py-0 px-2">    /// than its caller and the `FILE *` would belong to the wrong one.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8956,7 +8956,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8972,7 +8972,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Safety</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Safety</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8988,7 +8988,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -9004,7 +9004,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The caller must ensure that the `Savefile` outlives the returned `FILE *` since it is</pre>
+                <pre class="has-background-white py-0 px-2">    /// The caller must ensure that the `Savefile` outlives the returned `FILE *` since it is</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -9020,7 +9020,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; closed when the `Savefile` is dropped.</pre>
+                <pre class="has-background-white py-0 px-2">    /// closed when the `Savefile` is dropped.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -9324,7 +9324,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; checks whether a filter matches a packet</pre>
+                <pre class="has-background-white py-0 px-2">    /// checks whether a filter matches a packet</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -9852,7 +9852,7 @@
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">    fn fmt(&amp;self, f: &amp;mut fmt::Formatter&lt;&#x27;_&gt;) -&gt; fmt::Result {</pre>
+                <pre class="has-background-success-light py-0 px-2">    fn fmt(&amp;self, f: &amp;mut fmt::Formatter&lt;&#39;_&gt;) -&gt; fmt::Result {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -9910,13 +9910,13 @@
                 <a href="#618">618</a>
             </div>
             <div
-                class="column is-1 is-narrow p-0 has-text-centered has-text-white has-background-white"
-                role="cell" aria-label="no coverage">
-                
+                class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
+                role="cell" aria-label="1">
+                1
             </div>
-            <div class="column has-background-white p-0"
+            <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            self.0.code, self.0.jt, self.0.jf, self.0.k</pre>
+                <pre class="has-background-success-light py-0 px-2">            self.0.code, self.0.jt, self.0.jf, self.0.k</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -10044,7 +10044,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Open a raw file descriptor.</pre>
+                <pre class="has-background-white py-0 px-2">/// Open a raw file descriptor.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -10060,7 +10060,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -10076,7 +10076,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; # Safety</pre>
+                <pre class="has-background-white py-0 px-2">/// # Safety</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -10092,7 +10092,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -10108,7 +10108,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Unsafe, because the returned FILE assumes it is the sole owner of the file descriptor.</pre>
+                <pre class="has-background-white py-0 px-2">/// Unsafe, because the returned FILE assumes it is the sole owner of the file descriptor.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -10167,8 +10167,8 @@
             </div>
             <div
                 class="column is-1 is-narrow p-0 has-text-centered has-text-success-light has-background-success"
-                role="cell" aria-label="18">
-                18
+                role="cell" aria-label="9">
+                9
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
@@ -10236,7 +10236,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; GRCOV_EXCL_START</pre>
+                <pre class="has-background-white py-0 px-2">// GRCOV_EXCL_START</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -10748,7 +10748,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        #[allow(unused_unsafe)] &#x2F;&#x2F; unsafe still needed to compile on MSRV</pre>
+                <pre class="has-background-white py-0 px-2">        #[allow(unused_unsafe)] // unsafe still needed to compile on MSRV</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -11036,7 +11036,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F; GRCOV_EXCL_STOP</pre>
+                <pre class="has-background-white py-0 px-2">// GRCOV_EXCL_STOP</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -13372,7 +13372,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">            a.filter(&quot;whatever filter string, this won&#x27;t be run anyway&quot;, false)</pre>
+                <pre class="has-background-white py-0 px-2">            a.filter(&quot;whatever filter string, this won&#39;t be run anyway&quot;, false)</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -13804,7 +13804,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        break_handle.breakloop(); &#x2F;&#x2F; this call does not trigger mock after drop</pre>
+                <pre class="has-background-white py-0 px-2">        break_handle.breakloop(); // this call does not trigger mock after drop</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -14220,7 +14220,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        let result = capture.savefile(&quot;path&#x2F;to&#x2F;nowhere&quot;);</pre>
+                <pre class="has-background-white py-0 px-2">        let result = capture.savefile(&quot;path/to/nowhere&quot;);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -14748,7 +14748,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        let result = capture.savefile_append(&quot;path&#x2F;to&#x2F;nowhere&quot;);</pre>
+                <pre class="has-background-white py-0 px-2">        let result = capture.savefile_append(&quot;path/to/nowhere&quot;);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -15036,7 +15036,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        let result = capture.savefile_append(&quot;path&#x2F;to&#x2F;nowhere&quot;);</pre>
+                <pre class="has-background-white py-0 px-2">        let result = capture.savefile_append(&quot;path/to/nowhere&quot;);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -15372,7 +15372,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        let result = capture.savefile(&quot;path&#x2F;to&#x2F;nowhere&quot;);</pre>
+                <pre class="has-background-white py-0 px-2">        let result = capture.savefile(&quot;path/to/nowhere&quot;);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -15804,7 +15804,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        let result = capture.savefile_append(&quot;path&#x2F;to&#x2F;nowhere&quot;);</pre>
+                <pre class="has-background-white py-0 px-2">        let result = capture.savefile_append(&quot;path/to/nowhere&quot;);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -15980,7 +15980,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Lock must be acquired by caller.</pre>
+                <pre class="has-background-white py-0 px-2">        // Lock must be acquired by caller.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -17500,7 +17500,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F; A caplen past the end of the data, and a len shorter than what is written, are covered by</pre>
+                <pre class="has-background-white py-0 px-2">    // A caplen past the end of the data, and a len shorter than what is written, are covered by</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -17516,7 +17516,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F; the savefile tests. What is left to check here is that a truncated packet, which is what a</pre>
+                <pre class="has-background-white py-0 px-2">    // the savefile tests. What is left to check here is that a truncated packet, which is what a</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -17532,7 +17532,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F; caplen within the data means, still goes through with the header it came with.</pre>
+                <pre class="has-background-white py-0 px-2">    // caplen within the data means, still goes through with the header it came with.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -18668,7 +18668,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; For code coverage of the derive line.</pre>
+                <pre class="has-background-white py-0 px-2">        // For code coverage of the derive line.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -20332,7 +20332,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; An interface reads no savefile, so the -2 came from pcap_breakloop.</pre>
+                <pre class="has-background-white py-0 px-2">        // An interface reads no savefile, so the -2 came from pcap_breakloop.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -20428,7 +20428,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; The message left over from an earlier failure is not the reason the loop stopped.</pre>
+                <pre class="has-background-white py-0 px-2">        // The message left over from an earlier failure is not the reason the loop stopped.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -23836,7 +23836,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Catch the unwind here instead of letting it leave the test. mockall skips its</pre>
+                <pre class="has-background-white py-0 px-2">        // Catch the unwind here instead of letting it leave the test. mockall skips its</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -23852,7 +23852,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; checkpoint while a thread is panicking, so the expectations above would stay</pre>
+                <pre class="has-background-white py-0 px-2">        // checkpoint while a thread is panicking, so the expectations above would stay</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -23868,7 +23868,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; registered for whichever test runs next to drop on the wrong thread.</pre>
+                <pre class="has-background-white py-0 px-2">        // registered for whichever test runs next to drop on the wrong thread.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -25164,7 +25164,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; The message left over from an earlier failure is not the reason the loop stopped.</pre>
+                <pre class="has-background-white py-0 px-2">        // The message left over from an earlier failure is not the reason the loop stopped.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -26444,7 +26444,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Catch the unwind here instead of letting it leave the test. mockall skips its</pre>
+                <pre class="has-background-white py-0 px-2">        // Catch the unwind here instead of letting it leave the test. mockall skips its</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -26460,7 +26460,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; checkpoint while a thread is panicking, so the expectations above would stay</pre>
+                <pre class="has-background-white py-0 px-2">        // checkpoint while a thread is panicking, so the expectations above would stay</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -26476,7 +26476,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; registered for whichever test runs next to drop on the wrong thread.</pre>
+                <pre class="has-background-white py-0 px-2">        // registered for whichever test runs next to drop on the wrong thread.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -28636,7 +28636,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Packets are available, so the handler must stay unused.</pre>
+                <pre class="has-background-white py-0 px-2">        // Packets are available, so the handler must stay unused.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -29827,7 +29827,7 @@
         <footer class="footer">
             
                 <div class="content has-text-centered">
-                    <p class="heading">Date: 2026-10-18 06:51</p>
+                    <p class="heading">Date: 2026-12-03 20:11</p>
                 </div>
             
         </footer>

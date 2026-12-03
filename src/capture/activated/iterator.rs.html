@@ -7,7 +7,7 @@
     <body>
         <div class="container">
     <nav class="breadcrumb is-right" aria-label="breadcrumbs">
-        <ul><li><a href="../../../index.html">top_level</a></li><li><a href="./index.html">src&#x2F;capture&#x2F;activated</a></li><li class="is-active"><a href="#">iterator.rs</a></li>
+        <ul><li><a href="../../../index.html">top_level</a></li><li><a href="./index.html">src/capture/activated</a></li><li class="is-active"><a href="#">iterator.rs</a></li>
         </ul>
     </nav>
     <nav class="level">
@@ -15,7 +15,7 @@
         <div>
             <p class="heading">Lines</p>
             <p class="title has-text-success">
-                <abbr title="24 / 24">100 %</abbr></p>
+                <abbr title="24 / 24">100.0 %</abbr></p>
         </div>
     </div>
 
@@ -140,7 +140,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Implement an Iterator of Packet</pre>
+                <pre class="has-background-white py-0 px-2">/// Implement an Iterator of Packet</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -316,7 +316,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Returns a mutable reference to the inner [`Capture`].</pre>
+                <pre class="has-background-white py-0 px-2">    /// Returns a mutable reference to the inner [`Capture`].</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -892,7 +892,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    impl&lt;S: Activated + ?Sized + &#x27;static&gt; IntoIterator for Capture&lt;S&gt; {</pre>
+                <pre class="has-background-white py-0 px-2">    impl&lt;S: Activated + ?Sized + &#39;static&gt; IntoIterator for Capture&lt;S&gt; {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1020,7 +1020,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    impl&lt;S: Activated + ?Sized + &#x27;static&gt; Iterator for PacketLendingIter&lt;S&gt; {</pre>
+                <pre class="has-background-white py-0 px-2">    impl&lt;S: Activated + ?Sized + &#39;static&gt; Iterator for PacketLendingIter&lt;S&gt; {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1036,7 +1036,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        type Item&lt;&#x27;a&gt; = Result&lt;Packet&lt;&#x27;a&gt;, Error&gt;;</pre>
+                <pre class="has-background-white py-0 px-2">        type Item&lt;&#39;a&gt; = Result&lt;Packet&lt;&#39;a&gt;, Error&gt;;</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1068,7 +1068,7 @@
             </div>
             <div class="column has-background-success-light p-0"
                  role="cell">
-                <pre class="has-background-success-light py-0 px-2">        fn next(&amp;mut self) -&gt; Option&lt;Self::Item&lt;&#x27;_&gt;&gt; {</pre>
+                <pre class="has-background-success-light py-0 px-2">        fn next(&amp;mut self) -&gt; Option&lt;Self::Item&lt;&#39;_&gt;&gt; {</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -4755,7 +4755,7 @@
         <footer class="footer">
             
                 <div class="content has-text-centered">
-                    <p class="heading">Date: 2026-10-18 06:51</p>
+                    <p class="heading">Date: 2026-12-03 20:11</p>
                 </div>
             
         </footer>

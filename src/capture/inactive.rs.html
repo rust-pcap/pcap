@@ -7,7 +7,7 @@
     <body>
         <div class="container">
     <nav class="breadcrumb is-right" aria-label="breadcrumbs">
-        <ul><li><a href="../../index.html">top_level</a></li><li><a href="./index.html">src&#x2F;capture</a></li><li class="is-active"><a href="#">inactive.rs</a></li>
+        <ul><li><a href="../../index.html">top_level</a></li><li><a href="./index.html">src/capture</a></li><li class="is-active"><a href="#">inactive.rs</a></li>
         </ul>
     </nav>
     <nav class="level">
@@ -15,7 +15,7 @@
         <div>
             <p class="heading">Lines</p>
             <p class="title has-text-success">
-                <abbr title="56 / 56">100 %</abbr></p>
+                <abbr title="56 / 56">100.0 %</abbr></p>
         </div>
     </div>
 
@@ -268,7 +268,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Opens a capture handle for a device. You can pass a `Device` or an `&amp;str` device</pre>
+                <pre class="has-background-white py-0 px-2">    /// Opens a capture handle for a device. You can pass a `Device` or an `&amp;str` device</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -284,7 +284,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; name here. The handle is inactive, but can be activated via `.open()`.</pre>
+                <pre class="has-background-white py-0 px-2">    /// name here. The handle is inactive, but can be activated via `.open()`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -300,7 +300,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -316,7 +316,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Example</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Example</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -332,7 +332,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; ```</pre>
+                <pre class="has-background-white py-0 px-2">    /// ```</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -348,7 +348,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; use pcap::*;</pre>
+                <pre class="has-background-white py-0 px-2">    /// use pcap::*;</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -364,7 +364,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -380,7 +380,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; &#x2F;&#x2F; Usage 1: Capture from a single owned device</pre>
+                <pre class="has-background-white py-0 px-2">    /// // Usage 1: Capture from a single owned device</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -396,7 +396,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let dev: Device = pcap::Device::lookup()</pre>
+                <pre class="has-background-white py-0 px-2">    /// let dev: Device = pcap::Device::lookup()</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -412,7 +412,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;     .expect(&quot;device lookup failed&quot;)</pre>
+                <pre class="has-background-white py-0 px-2">    ///     .expect(&quot;device lookup failed&quot;)</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -428,7 +428,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;     .expect(&quot;no device available&quot;);</pre>
+                <pre class="has-background-white py-0 px-2">    ///     .expect(&quot;no device available&quot;);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -444,7 +444,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let cap1 = Capture::from_device(dev);</pre>
+                <pre class="has-background-white py-0 px-2">    /// let cap1 = Capture::from_device(dev);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -460,7 +460,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -476,7 +476,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; &#x2F;&#x2F; Usage 2: Capture from an element of device list.</pre>
+                <pre class="has-background-white py-0 px-2">    /// // Usage 2: Capture from an element of device list.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -492,7 +492,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let list: Vec&lt;Device&gt; = pcap::Device::list().unwrap();</pre>
+                <pre class="has-background-white py-0 px-2">    /// let list: Vec&lt;Device&gt; = pcap::Device::list().unwrap();</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -508,7 +508,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let cap2 = Capture::from_device(list[0].clone());</pre>
+                <pre class="has-background-white py-0 px-2">    /// let cap2 = Capture::from_device(list[0].clone());</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -524,7 +524,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -540,7 +540,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; &#x2F;&#x2F; Usage 3: Capture from `&amp;str` device name</pre>
+                <pre class="has-background-white py-0 px-2">    /// // Usage 3: Capture from `&amp;str` device name</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -556,7 +556,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; let cap3 = Capture::from_device(&quot;eth0&quot;);</pre>
+                <pre class="has-background-white py-0 px-2">    /// let cap3 = Capture::from_device(&quot;eth0&quot;);</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -572,7 +572,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; ```</pre>
+                <pre class="has-background-white py-0 px-2">    /// ```</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -716,7 +716,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Activates an inactive capture created from `Capture::from_device()` or returns an error.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Activates an inactive capture created from `Capture::from_device()` or returns an error.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -732,7 +732,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -748,7 +748,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; libpcap activates the capture but warns about it when it cannot honor every request,</pre>
+                <pre class="has-background-white py-0 px-2">    /// libpcap activates the capture but warns about it when it cannot honor every request,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -764,7 +764,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; such as on a device with no promiscuous mode. The capture is usable, so a warning is not</pre>
+                <pre class="has-background-white py-0 px-2">    /// such as on a device with no promiscuous mode. The capture is usable, so a warning is not</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -780,7 +780,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; an error; [`Capture::warning`] is where it can be read.</pre>
+                <pre class="has-background-white py-0 px-2">    /// an error; [`Capture::warning`] is where it can be read.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -924,7 +924,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; A warning leaves a message of its own, and no call between pcap_create and here</pre>
+                <pre class="has-background-white py-0 px-2">        // A warning leaves a message of its own, and no call between pcap_create and here</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -940,7 +940,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; writes the error buffer, so its contents belong to this warning.</pre>
+                <pre class="has-background-white py-0 px-2">        // writes the error buffer, so its contents belong to this warning.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1052,7 +1052,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Now that the handle is active, `pcap_setmintocopy` will take the value that</pre>
+                <pre class="has-background-white py-0 px-2">        // Now that the handle is active, `pcap_setmintocopy` will take the value that</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1068,7 +1068,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; `immediate_mode` left behind.</pre>
+                <pre class="has-background-white py-0 px-2">        // `immediate_mode` left behind.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1228,7 +1228,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set the read timeout for the Capture. By default, this is 0, so it will block indefinitely.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set the read timeout for the Capture. By default, this is 0, so it will block indefinitely.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1324,7 +1324,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set the timestamp type to be used by a capture device.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set the timestamp type to be used by a capture device.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1340,7 +1340,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1356,7 +1356,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Errors</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Errors</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1372,7 +1372,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1388,7 +1388,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; If the capture device does not support the timestamp type, an error will be returned.</pre>
+                <pre class="has-background-white py-0 px-2">    /// If the capture device does not support the timestamp type, an error will be returned.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1516,7 +1516,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; libpcap leaves the error buffer alone here. All it reports is whether the device</pre>
+                <pre class="has-background-white py-0 px-2">        // libpcap leaves the error buffer alone here. All it reports is whether the device</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1532,7 +1532,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; claims to support the type, so there is no message to pass on.</pre>
+                <pre class="has-background-white py-0 px-2">        // claims to support the type, so there is no message to pass on.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1660,7 +1660,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set promiscuous mode on or off. By default, this is off.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set promiscuous mode on or off. By default, this is off.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1756,7 +1756,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set immediate mode on or off. By default, this is off.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set immediate mode on or off. By default, this is off.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1772,7 +1772,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1788,7 +1788,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Note that in WinPcap, immediate mode is set by passing a 0 argument to `min_to_copy`.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Note that in WinPcap, immediate mode is set by passing a 0 argument to `min_to_copy`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1804,7 +1804,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Immediate mode will be unset if `min_to_copy` is later called with a non-zero argument.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Immediate mode will be unset if `min_to_copy` is later called with a non-zero argument.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1820,7 +1820,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Immediate mode is unset by resetting `min_to_copy` to the WinPcap default possibly changing</pre>
+                <pre class="has-background-white py-0 px-2">    /// Immediate mode is unset by resetting `min_to_copy` to the WinPcap default possibly changing</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1836,7 +1836,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; a previously set value. When using `min_to_copy`, it is best to avoid `immediate_mode`.</pre>
+                <pre class="has-background-white py-0 px-2">    /// a previously set value. When using `min_to_copy`, it is best to avoid `immediate_mode`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1884,7 +1884,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Prior to 1.5.0 when `pcap_set_immediate_mode` was introduced, the necessary steps to set</pre>
+                <pre class="has-background-white py-0 px-2">        // Prior to 1.5.0 when `pcap_set_immediate_mode` was introduced, the necessary steps to set</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1900,7 +1900,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; immediate mode were more complicated, depended on the OS, and in some configurations had</pre>
+                <pre class="has-background-white py-0 px-2">        // immediate mode were more complicated, depended on the OS, and in some configurations had</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1916,7 +1916,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; to be set on an active capture. See</pre>
+                <pre class="has-background-white py-0 px-2">        // to be set on an active capture. See</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1932,7 +1932,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; https:&#x2F;&#x2F;www.tcpdump.org&#x2F;manpages&#x2F;pcap_set_immediate_mode.3pcap.html. Since we do not</pre>
+                <pre class="has-background-white py-0 px-2">        // https://www.tcpdump.org/manpages/pcap_set_immediate_mode.3pcap.html. Since we do not</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1948,7 +1948,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; expect pre-1.5.0 version on unix systems in the wild, those cases are simply ignored.</pre>
+                <pre class="has-background-white py-0 px-2">        // expect pre-1.5.0 version on unix systems in the wild, those cases are simply ignored.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1964,7 +1964,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; Without `pcap_set_immediate_mode`, immediate mode is a `pcap_setmintocopy` of 0,</pre>
+                <pre class="has-background-white py-0 px-2">        // Without `pcap_set_immediate_mode`, immediate mode is a `pcap_setmintocopy` of 0,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1980,7 +1980,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; which pcap takes only once the handle has been activated, so leave the value for</pre>
+                <pre class="has-background-white py-0 px-2">        // which pcap takes only once the handle has been activated, so leave the value for</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -1996,7 +1996,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; `open`.</pre>
+                <pre class="has-background-white py-0 px-2">        // `open`.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2332,7 +2332,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set want_pktap to true or false. The default is maintained by libpcap.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set want_pktap to true or false. The default is maintained by libpcap.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2460,7 +2460,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set rfmon mode on or off. The default is maintained by pcap.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set rfmon mode on or off. The default is maintained by pcap.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2572,7 +2572,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set the buffer size for incoming packet data.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set the buffer size for incoming packet data.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2588,7 +2588,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2604,7 +2604,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The default is 1000000. This should always be larger than the snaplen.</pre>
+                <pre class="has-background-white py-0 px-2">    /// The default is 1000000. This should always be larger than the snaplen.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2700,7 +2700,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set the timestamp precision returned in captures.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set the timestamp precision returned in captures.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2716,7 +2716,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2732,7 +2732,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; # Errors</pre>
+                <pre class="has-background-white py-0 px-2">    /// # Errors</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2748,7 +2748,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2764,7 +2764,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; If the capture device does not support the timestamp precision, an error will be returned.</pre>
+                <pre class="has-background-white py-0 px-2">    /// If the capture device does not support the timestamp precision, an error will be returned.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2892,7 +2892,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; libpcap leaves the error buffer alone here. All it reports is whether the device</pre>
+                <pre class="has-background-white py-0 px-2">        // libpcap leaves the error buffer alone here. All it reports is whether the device</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -2908,7 +2908,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; claims to support the precision, so there is no message to pass on.</pre>
+                <pre class="has-background-white py-0 px-2">        // claims to support the precision, so there is no message to pass on.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3036,7 +3036,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Set the snaplen size (the maximum length of a packet captured into the buffer).</pre>
+                <pre class="has-background-white py-0 px-2">    /// Set the snaplen size (the maximum length of a packet captured into the buffer).</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3052,7 +3052,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Useful if you only want certain headers, but not the entire packet.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Useful if you only want certain headers, but not the entire packet.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3068,7 +3068,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3084,7 +3084,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The default is 65535.</pre>
+                <pre class="has-background-white py-0 px-2">    /// The default is 65535.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3228,7 +3228,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Timestamp types</pre>
+                <pre class="has-background-white py-0 px-2">/// Timestamp types</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3244,7 +3244,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3260,7 +3260,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Not all systems and interfaces will necessarily support all of these. They are described in</pre>
+                <pre class="has-background-white py-0 px-2">/// Not all systems and interfaces will necessarily support all of these. They are described in</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3276,7 +3276,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; more detail in [pcap-tstamp(7)](https:&#x2F;&#x2F;www.tcpdump.org&#x2F;manpages&#x2F;pcap-tstamp.7.html).</pre>
+                <pre class="has-background-white py-0 px-2">/// more detail in [pcap-tstamp(7)](https://www.tcpdump.org/manpages/pcap-tstamp.7.html).</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3292,7 +3292,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3308,7 +3308,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Note that timestamps synchronized with the system clock can go backwards, as the system clock</pre>
+                <pre class="has-background-white py-0 px-2">/// Note that timestamps synchronized with the system clock can go backwards, as the system clock</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3324,7 +3324,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; can go backwards.  If a clock is not in sync with the system clock, that could be because the</pre>
+                <pre class="has-background-white py-0 px-2">/// can go backwards.  If a clock is not in sync with the system clock, that could be because the</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3340,7 +3340,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; system clock isn&#x27;t keeping accurate time, because the other clock isn&#x27;t keeping accurate time,</pre>
+                <pre class="has-background-white py-0 px-2">/// system clock isn&#39;t keeping accurate time, because the other clock isn&#39;t keeping accurate time,</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3356,7 +3356,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; or both.</pre>
+                <pre class="has-background-white py-0 px-2">/// or both.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3372,7 +3372,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3388,7 +3388,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; Note that host-provided timestamps generally correspond to the time when the timestamping</pre>
+                <pre class="has-background-white py-0 px-2">/// Note that host-provided timestamps generally correspond to the time when the timestamping</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3404,7 +3404,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; code sees the packet; this could be some unknown amount of time after the first or last bit of</pre>
+                <pre class="has-background-white py-0 px-2">/// code sees the packet; this could be some unknown amount of time after the first or last bit of</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3420,7 +3420,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; the packet is received by the network adapter, due to batching of interrupts for packet</pre>
+                <pre class="has-background-white py-0 px-2">/// the packet is received by the network adapter, due to batching of interrupts for packet</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3436,7 +3436,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">&#x2F;&#x2F;&#x2F; arrival, queueing delays, etc..</pre>
+                <pre class="has-background-white py-0 px-2">/// arrival, queueing delays, etc..</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3468,7 +3468,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; Timestamps are provided by the host machine, rather than by the capture device.</pre>
+                <pre class="has-background-white py-0 px-2">    /// Timestamps are provided by the host machine, rather than by the capture device.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3484,7 +3484,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3500,7 +3500,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The characteristics of the timestamp are unknown.</pre>
+                <pre class="has-background-white py-0 px-2">    /// The characteristics of the timestamp are unknown.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3532,7 +3532,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; A timestamp provided by the host machine that is low precision but relatively cheap to</pre>
+                <pre class="has-background-white py-0 px-2">    /// A timestamp provided by the host machine that is low precision but relatively cheap to</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3548,7 +3548,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; fetch.</pre>
+                <pre class="has-background-white py-0 px-2">    /// fetch.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3564,7 +3564,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3580,7 +3580,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; It is taken from the system clock, so it is synchronized with the times you would fetch</pre>
+                <pre class="has-background-white py-0 px-2">    /// It is taken from the system clock, so it is synchronized with the times you would fetch</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3596,7 +3596,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; from system calls.</pre>
+                <pre class="has-background-white py-0 px-2">    /// from system calls.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3628,7 +3628,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; A timestamp provided by the host machine that is high precision. It might be more expensive</pre>
+                <pre class="has-background-white py-0 px-2">    /// A timestamp provided by the host machine that is high precision. It might be more expensive</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3644,7 +3644,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; to fetch than [`TimestampType::HostLowPrec`].</pre>
+                <pre class="has-background-white py-0 px-2">    /// to fetch than [`TimestampType::HostLowPrec`].</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3660,7 +3660,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3676,7 +3676,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; From libpcap 1.10.0 on it is synchronized with the system clock. Before that it might or</pre>
+                <pre class="has-background-white py-0 px-2">    /// From libpcap 1.10.0 on it is synchronized with the system clock. Before that it might or</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3692,7 +3692,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; might not have been.</pre>
+                <pre class="has-background-white py-0 px-2">    /// might not have been.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3724,7 +3724,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; A high-precision timestamp supplied by the capture device.</pre>
+                <pre class="has-background-white py-0 px-2">    /// A high-precision timestamp supplied by the capture device.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3740,7 +3740,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3756,7 +3756,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The timestamp is synchronized with the system clock.</pre>
+                <pre class="has-background-white py-0 px-2">    /// The timestamp is synchronized with the system clock.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3788,7 +3788,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; A high-precision timestamp supplied by the capture device.</pre>
+                <pre class="has-background-white py-0 px-2">    /// A high-precision timestamp supplied by the capture device.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3804,7 +3804,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3820,7 +3820,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The timestamp is not synchronized with the system clock.</pre>
+                <pre class="has-background-white py-0 px-2">    /// The timestamp is not synchronized with the system clock.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3852,7 +3852,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; A timestamp provided by the host machine that is high precision. It might be more expensive</pre>
+                <pre class="has-background-white py-0 px-2">    /// A timestamp provided by the host machine that is high precision. It might be more expensive</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3868,7 +3868,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; to fetch than [`TimestampType::HostLowPrec`].</pre>
+                <pre class="has-background-white py-0 px-2">    /// to fetch than [`TimestampType::HostLowPrec`].</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3884,7 +3884,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F;</pre>
+                <pre class="has-background-white py-0 px-2">    ///</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -3900,7 +3900,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F;&#x2F; The timestamp is not synchronized with the system clock.</pre>
+                <pre class="has-background-white py-0 px-2">    /// The timestamp is not synchronized with the system clock.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -5068,7 +5068,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; A device with no promiscuous mode is activated all the same.</pre>
+                <pre class="has-background-white py-0 px-2">        // A device with no promiscuous mode is activated all the same.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -6908,7 +6908,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">        &#x2F;&#x2F; For code coverage of the derive line.</pre>
+                <pre class="has-background-white py-0 px-2">        // For code coverage of the derive line.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8428,7 +8428,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F; A library without pcap_set_immediate_mode takes the value through pcap_setmintocopy</pre>
+                <pre class="has-background-white py-0 px-2">    // A library without pcap_set_immediate_mode takes the value through pcap_setmintocopy</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -8444,7 +8444,7 @@
             </div>
             <div class="column has-background-white p-0"
                  role="cell">
-                <pre class="has-background-white py-0 px-2">    &#x2F;&#x2F; instead, and only once the handle is active.</pre>
+                <pre class="has-background-white py-0 px-2">    // instead, and only once the handle is active.</pre>
             </div>
         </div><div class="columns p-0 m-0" role="row">
             <div
@@ -11923,7 +11923,7 @@
         <footer class="footer">
             
                 <div class="content has-text-centered">
-                    <p class="heading">Date: 2026-10-18 06:51</p>
+                    <p class="heading">Date: 2026-12-03 20:11</p>
                 </div>
             
         </footer>
