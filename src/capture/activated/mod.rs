@@ -392,14 +392,14 @@ impl<T: Activated + ?Sized> Capture<T> {
     }
 
     fn netmask(&self) -> u32 {
-        let Some(device) = &self.device else {
+        let Some(name) = &self.name else {
             return 0;
         };
         let (mut net, mut mask) = (0, 0);
         let found = Error::with_errbuf(|err| {
             let library = raw::require_library()?;
             Ok(unsafe {
-                raw::pcap_lookupnet(&library, device.as_ptr(), &mut net, &mut mask, err) == 0
+                raw::pcap_lookupnet(&library, name.as_ptr(), &mut net, &mut mask, err) == 0
             })
         });
         match found {

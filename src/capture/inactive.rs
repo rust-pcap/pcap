@@ -38,7 +38,7 @@ impl Capture<Inactive> {
         let mut capture = Capture::new_raw(Some(name.clone()), |library, name, err| unsafe {
             raw::pcap_create(library, name, err)
         })?;
-        capture.device = Some(name);
+        capture.name = Some(name);
         Ok(capture)
     }
 
