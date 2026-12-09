@@ -66,18 +66,20 @@ use std::path::Path;
 
 use self::Error::*;
 
+mod bpf;
 mod capture;
 mod codec;
 mod device;
 mod linktype;
 mod packet;
 
+#[cfg(libpcap_1_10_0)]
+pub use bpf::BpfProgramRef;
+pub use bpf::{BpfInstruction, BpfProgram};
 #[cfg(not(windows))]
 pub use capture::activated::open_raw_fd;
 pub use capture::{
-    activated::{
-        BpfInstruction, BpfProgram, BreakLoop, Direction, Savefile, Stat, iterator::PacketIter,
-    },
+    activated::{BreakLoop, Direction, Savefile, Stat, iterator::PacketIter},
     inactive::TimestampType,
     {Activated, Active, Capture, Dead, Inactive, Offline, Precision, State, Warning, WarningCode},
 };
@@ -180,6 +182,8 @@ pub enum Error {
     /// The underlying library returned an error it has a code for, along with the message it
     /// left behind. The message is sometimes the more useful of the two.
     PcapErrorCode(ErrorCode, String),
+    /// The instructions do not form a valid offline classic BPF program
+    InvalidBpfProgram,
     /// The linktype was invalid or unknown
     InvalidLinktype,
     /// The capture device does not support the timestamp type
@@ -323,6 +327,7 @@ impl fmt::Display for Error {
             // describing the code when there is no message, as for a loop that was told to stop.
             PcapErrorCode(code, ref e) if e.is_empty() => write!(f, "libpcap error: {code}"),
             PcapErrorCode(_, ref e) => write!(f, "libpcap error: {e}"),
+            InvalidBpfProgram => write!(f, "invalid classic BPF program"),
             InvalidLinktype => write!(f, "invalid or unknown linktype"),
             UnsupportedTimestampType => write!(f, "unsupported timestamp type"),
             UnsupportedTimestampPrecision => write!(f, "unsupported timestamp precision"),
@@ -360,6 +365,7 @@ impl std::error::Error for Error {
             PcapError(..) => "libpcap FFI error",
             PcapErrorCode(..) => "libpcap FFI error with a status code",
             InvalidString => "libpcap returned a null string",
+            InvalidBpfProgram => "invalid classic BPF program",
             InvalidLinktype => "invalid or unknown linktype",
             UnsupportedTimestampType => "unsupported timestamp type",
             UnsupportedTimestampPrecision => "unsupported timestamp precision",
@@ -574,6 +580,7 @@ mod tests {
         errors.push(cstr.to_str().unwrap_err().into());
         errors.push(Error::InvalidString);
         errors.push(Error::PcapError("git rekt".to_string()));
+        errors.push(Error::InvalidBpfProgram);
         errors.push(Error::InvalidLinktype);
         errors.push(Error::UnsupportedTimestampType);
         errors.push(Error::UnsupportedTimestampPrecision);

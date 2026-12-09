@@ -5,6 +5,8 @@
 ### Added
 
 - Binding for `pcap_lookupnet` added.
+- `BpfProgramRef` can validate and run a borrowed slice of classic BPF instructions offline
+  with libpcap 1.10.0 or later. Use `BpfInstruction::new` to define static packet filters.
 - `TimestampType::HostHighPrecUnsynced`, which libpcap 1.10.0 added alongside committing
   `PCAP_TSTAMP_HOST_HIPREC` to being synchronized with the system clock. It is only present when
   building against libpcap 1.10.0 or later, since earlier versions do not know the type.
