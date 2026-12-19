@@ -2,6 +2,8 @@ mod offline;
 
 use tempfile::TempDir;
 
+#[cfg(libpcap_1_10_0)]
+use pcap::{BpfInstruction, BpfProgramRef};
 use pcap::{Capture, Error, ErrorCode, Linktype};
 
 use crate::{Packets, capture_from_test_file};
@@ -237,6 +239,52 @@ fn test_compile() {
 
     assert!(!instructions.is_empty());
     assert!(!program.filter(packet.data));
+}
+
+#[test]
+#[cfg(libpcap_1_10_0)]
+fn filter_with_borrowed_instructions() {
+    // Match IPv4 by the high nibble of the first byte.
+    const IPV4: &[BpfInstruction] = &[
+        BpfInstruction::new(0x30, 0, 0, 0),    // ldb [0]
+        BpfInstruction::new(0x54, 0, 0, 0xf0), // and #0xf0
+        BpfInstruction::new(0x15, 0, 1, 0x40), // jeq #0x40
+        BpfInstruction::new(0x06, 0, 0, u32::MAX),
+        BpfInstruction::new(0x06, 0, 0, 0),
+    ];
+    let program = BpfProgramRef::new(IPV4).unwrap();
+    assert!(program.filter(&[0x45]));
+    assert!(!program.filter(&[0x60]));
+    assert!(!program.filter(&[]));
+}
+
+#[test]
+#[cfg(libpcap_1_10_0)]
+fn reject_empty_borrowed_program() {
+    assert!(matches!(
+        BpfProgramRef::new(&[]),
+        Err(Error::InvalidBpfProgram)
+    ));
+}
+
+#[test]
+#[cfg(libpcap_1_10_0)]
+fn reject_invalid_borrowed_programs() {
+    let ret = BpfInstruction::new(0x06, 0, 0, 0);
+    let programs: &[&[BpfInstruction]] = &[
+        // No final ret, an out-of-range branch, a scratch word past the end and a constant
+        // division by zero.
+        &[BpfInstruction::new(0x00, 0, 0, 0)],
+        &[BpfInstruction::new(0x15, 1, 0, 0), ret],
+        &[BpfInstruction::new(0x60, 0, 0, 16), ret],
+        &[BpfInstruction::new(0x34, 0, 0, 0), ret],
+    ];
+    for program in programs {
+        assert!(matches!(
+            BpfProgramRef::new(program),
+            Err(Error::InvalidBpfProgram)
+        ));
+    }
 }
 
 #[test]

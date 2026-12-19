@@ -522,6 +522,7 @@ pcap_ffi! {
                 arg2: *const pcap_pkthdr,
                 arg3: *const c_uchar,
             ) -> c_int;
+            pub fn bpf_validate(arg1: *const bpf_insn, arg2: c_int) -> c_int;
             pub fn pcap_datalink(arg1: *mut pcap_t) -> c_int;
             // pub fn pcap_datalink_ext(arg1: *mut pcap_t) -> c_int;
             pub fn pcap_list_datalinks(arg1: *mut pcap_t, arg2: *mut *mut c_int) -> c_int;

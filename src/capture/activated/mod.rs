@@ -7,7 +7,6 @@ use std::{
     any::Any,
     convert::TryInto,
     ffi::CString,
-    fmt,
     mem::{self, MaybeUninit},
     panic::{AssertUnwindSafe, catch_unwind, resume_unwind},
     path::Path,
@@ -23,7 +22,7 @@ use std::os::unix::io::RawFd;
 use libc::FILE;
 
 use crate::{
-    Error,
+    BpfProgram, Error,
     capture::{Activated, Capture, PcapHandle},
     codec::PacketCodec,
     linktype::Linktype,
@@ -379,15 +378,15 @@ impl<T: Activated + ?Sized> Capture<T> {
         let program = CString::new(program)?;
 
         unsafe {
-            let mut bpf_program: raw::bpf_program = mem::zeroed();
+            let mut bpf_program: BpfProgram = mem::zeroed();
             let ret = raw::pcap_compile(
                 self.handle.as_ptr(),
-                &mut bpf_program,
+                ptr::from_mut(&mut bpf_program).cast(),
                 program.as_ptr(),
                 optimize as libc::c_int,
                 u32::from_be(netmask),
             );
-            self.check_err(ret != -1).and(Ok(BpfProgram(bpf_program)))
+            self.check_err(ret != -1).and(Ok(bpf_program))
         }
     }
 
@@ -415,7 +414,8 @@ impl<T: Activated + ?Sized> Capture<T> {
     /// See <http://biot.com/capstats/bpf.html> for more information about this syntax.
     pub fn filter(&mut self, program: &str, optimize: bool) -> Result<(), Error> {
         let mut bpf_program = self.compile(program, optimize)?;
-        let ret = unsafe { raw::pcap_setfilter(self.handle.as_ptr(), &mut bpf_program.0) };
+        let program = ptr::from_mut(&mut bpf_program).cast();
+        let ret = unsafe { raw::pcap_setfilter(self.handle.as_ptr(), program) };
         self.check_err(ret != -1)
     }
 
@@ -597,56 +597,6 @@ impl Drop for Savefile {
         unsafe { raw::pcap_dump_close(self.handle.as_ptr()) }
     }
 }
-
-#[repr(transparent)]
-pub struct BpfInstruction(raw::bpf_insn);
-#[repr(transparent)]
-pub struct BpfProgram(raw::bpf_program);
-
-impl BpfProgram {
-    /// checks whether a filter matches a packet
-    pub fn filter(&self, buf: &[u8]) -> bool {
-        let header = PacketHeader {
-            ts: libc::timeval {
-                tv_sec: 0,
-                tv_usec: 0,
-            },
-            caplen: buf.len() as u32,
-            len: buf.len() as u32,
-        };
-        let mut converted = MaybeUninit::uninit();
-        unsafe {
-            raw::pcap_offline_filter(&self.0, header.as_raw(&mut converted), buf.as_ptr()) > 0
-        }
-    }
-
-    pub fn get_instructions(&self) -> &[BpfInstruction] {
-        unsafe {
-            slice::from_raw_parts(
-                self.0.bf_insns as *const BpfInstruction,
-                self.0.bf_len as usize,
-            )
-        }
-    }
-}
-
-impl Drop for BpfProgram {
-    fn drop(&mut self) {
-        unsafe { raw::pcap_freecode(&mut self.0) }
-    }
-}
-
-impl fmt::Display for BpfInstruction {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(
-            f,
-            "{} {} {} {}",
-            self.0.code, self.0.jt, self.0.jf, self.0.k
-        )
-    }
-}
-
-unsafe impl Send for BpfProgram {}
 
 #[cfg(not(windows))]
 /// Open a raw file descriptor.
@@ -1430,17 +1380,6 @@ mod tests {
 
         let result = capture.stats();
         assert!(result.is_err());
-    }
-
-    #[test]
-    fn test_bpf_instruction_display() {
-        let instr = BpfInstruction(raw::bpf_insn {
-            code: 1,
-            jt: 2,
-            jf: 3,
-            k: 4,
-        });
-        assert_eq!(format!("{instr}"), "1 2 3 4");
     }
 
     #[test]
