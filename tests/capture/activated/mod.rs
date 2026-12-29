@@ -1,8 +1,10 @@
 mod offline;
 
+use std::panic::{AssertUnwindSafe, catch_unwind};
+
 use tempfile::TempDir;
 
-use pcap::{Capture, Error, ErrorCode, Linktype};
+use pcap::{Capture, Error, ErrorCode, Linktype, Packet};
 
 use crate::{Packets, capture_from_test_file};
 
@@ -292,6 +294,53 @@ fn read_packet_via_pcap_loop() {
 fn panic_in_pcap_loop() {
     let mut capture = capture_from_test_file("packet_snaplen_65535.pcap");
     capture.for_each(None, |_| panic!()).unwrap();
+}
+
+// A handler that panics must not leave the capture told to stop, or the next read reports the end
+// of the savefile with packets still in it.
+#[test]
+fn panic_keeps_savefile_readable() {
+    let mut packets = Packets::new();
+    for i in 1..=4 {
+        packets.push(1460408319, 1234, 1, 1, &[i]);
+    }
+
+    let dir = TempDir::new().unwrap();
+    let tmpfile = dir.path().join("test.pcap");
+
+    let cap = Capture::dead(Linktype(1)).unwrap();
+    let mut save = cap.savefile(&tmpfile).unwrap();
+    packets.foreach(|p| save.write(p));
+    drop(save);
+
+    for count in [None, Some(1), Some(2), Some(3), Some(4), Some(5)] {
+        for panic_at in 1..=count.unwrap_or(4).min(4) as u8 {
+            for dispatch in [false, true] {
+                let mut cap = Capture::from_file(&tmpfile).unwrap();
+
+                let mut seen = 0;
+                let result = catch_unwind(AssertUnwindSafe(|| {
+                    let handler = |packet: Packet| {
+                        seen += 1;
+                        assert_ne!(packet.data, &[panic_at]);
+                    };
+                    if dispatch {
+                        cap.dispatch(count, handler).map(|_| ())
+                    } else {
+                        cap.for_each(count, handler)
+                    }
+                }));
+                assert!(result.is_err());
+                assert_eq!(seen, panic_at);
+
+                // The capture carries on with the packet after the one that panicked.
+                for i in panic_at + 1..=4 {
+                    assert_eq!(cap.next_packet().unwrap().data, &[i]);
+                }
+                assert_eq!(cap.next_packet().unwrap_err(), Error::NoMorePackets);
+            }
+        }
+    }
 }
 
 #[test]

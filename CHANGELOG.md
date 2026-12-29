@@ -84,6 +84,8 @@
   path returns the new `Error::InvalidPath`, where `savefile` used to panic and `from_file` used
   to report that a null pointer had been supplied as the file name.
 - `Savefile::write` no longer reads past the end of the packet data.
+- After a panic in a `for_each` or `dispatch` handler, the next read from a savefile no longer
+  reports `Error::NoMorePackets` with packets still in the file.
 - `Device::list` and `Device::lookup` leave out an interface whose name is not valid UTF-8
   instead of failing the whole enumeration with `Error::MalformedError`, and keep a description
   that is not valid UTF-8 lossily rather than rejecting it.
