@@ -36,6 +36,32 @@ fn capture_dead_savefile() {
     packets.verify(&mut cap);
 }
 
+// libpcap's API uses a different value for these than the one it stores in the savefile.
+#[test]
+fn capture_dead_savefile_converted_linktype() {
+    for (linktype, name, stored) in [
+        (Linktype::ATM_RFC1483, "ATM_RFC1483", 100),
+        (Linktype::RAW, "RAW", 101),
+    ] {
+        assert_eq!(linktype.get_name().unwrap(), name);
+        assert_eq!(Linktype::from_name(name).unwrap(), linktype);
+
+        let dir = TempDir::new().unwrap();
+        let tmpfile = dir.path().join("test.pcap");
+
+        let cap = Capture::dead(linktype).unwrap();
+        drop(cap.savefile(&tmpfile).unwrap());
+
+        // The link-layer type is the last field of the 24-byte file header.
+        let header = std::fs::read(&tmpfile).unwrap();
+        let field = u32::from_ne_bytes(header[20..24].try_into().unwrap());
+        assert_eq!(field, stored);
+
+        let cap = Capture::from_file(&tmpfile).unwrap();
+        assert_eq!(cap.get_datalink(), linktype);
+    }
+}
+
 // APFS validates file names as UTF-8 and rejects the rest with EILSEQ, so a name that is not
 // valid UTF-8 only round trips where a file name is an opaque byte string.
 #[test]

@@ -6,6 +6,9 @@ use crate::{Error, cstr_to_string, raw};
 ///
 /// As an example, `Linktype(1)` is ethernet. A full list of linktypes is available
 /// [here](http://www.tcpdump.org/linktypes.html). The const bellow are not exhaustive.
+///
+/// libpcap takes and returns `DLT_` values. For a few link types that differs from the `LINKTYPE_`
+/// value stored in a savefile, and libpcap converts between the two.
 /// ```rust
 /// use pcap::Linktype;
 ///
@@ -55,8 +58,13 @@ impl Linktype {
     pub const FDDI: Self = Self(10);
     pub const PPP_HDLC: Self = Self(50);
     pub const PPP_ETHER: Self = Self(51);
-    pub const ATM_RFC1483: Self = Self(100);
-    pub const RAW: Self = Self(101);
+    pub const ATM_RFC1483: Self = Self(11);
+    /// Raw IP. This is libpcap's `DLT_RAW`, not the 101 (`LINKTYPE_RAW`) that a savefile holds.
+    #[cfg(not(target_os = "openbsd"))]
+    pub const RAW: Self = Self(12);
+    /// Raw IP. This is libpcap's `DLT_RAW`, not the 101 (`LINKTYPE_RAW`) that a savefile holds.
+    #[cfg(target_os = "openbsd")]
+    pub const RAW: Self = Self(14);
     pub const C_HDLC: Self = Self(104);
     pub const IEEE802_11: Self = Self(105);
     pub const FRELAY: Self = Self(107);

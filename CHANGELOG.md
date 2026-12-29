@@ -92,6 +92,10 @@
   `libc::timeval` on a 32-bit system with a 64-bit `time_t`.
 - `compile` and `filter` on a capture opened from a device pass libpcap the device's netmask
   instead of 0.
+- `Linktype::RAW` and `Linktype::ATM_RFC1483` hold the values libpcap uses in its API, 12 (14 on
+  OpenBSD) and 11, rather than the 101 and 100 it stores in a savefile. `get_datalink` on a
+  device or a savefile never returned the old values, and a dead capture opened with one could
+  not write a savefile.
 
 ## [2.5.0] - 2026-08-15
 
