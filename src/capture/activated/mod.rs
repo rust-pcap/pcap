@@ -269,6 +269,7 @@ impl<T: Activated + ?Sized> Capture<T> {
             )
         };
         if let Some(e) = handler.panic_payload {
+            self.clear_break(return_code);
             resume_unwind(e);
         }
         if return_code < 0 {
@@ -322,6 +323,7 @@ impl<T: Activated + ?Sized> Capture<T> {
             )
         };
         if let Some(e) = handler.panic_payload {
+            self.clear_break(return_code);
             resume_unwind(e);
         }
         // A successful pcap_dispatch returns the number of packets processed, not 0 like
@@ -331,6 +333,22 @@ impl<T: Activated + ?Sized> Capture<T> {
         }
 
         Ok(return_code as usize)
+    }
+
+    /// Make a savefile readable again after a handler that panicked had its loop stopped.
+    ///
+    /// Only a return code of `PCAP_ERROR_BREAK` says that libpcap has cleared the break flag. When
+    /// it returns after the last packet asked for, or `pcap_dispatch` returns the number of packets
+    /// it had processed, the flag is still set and would stop the next read. One more read clears
+    /// it, and with the flag set that read returns before it reaches a packet.
+    ///
+    /// This leaves an interface alone, where a read could block.
+    fn clear_break(&mut self, return_code: libc::c_int) {
+        if return_code >= 0 && self.reads_savefile() {
+            let mut header: *mut raw::pcap_pkthdr = ptr::null_mut();
+            let mut packet: *const libc::c_uchar = ptr::null();
+            unsafe { raw::pcap_next_ex(self.handle.as_ptr(), &mut header, &mut packet) };
+        }
     }
 
     /// Returns a thread-safe `BreakLoop` handle for calling pcap_breakloop() on an active capture.
@@ -1511,6 +1529,11 @@ mod tests {
             .withf_st(move |arg1| *arg1 == pcap)
             .return_once_st(move |_| {});
 
+        let ctx = raw::pcap_file_context();
+        ctx.expect()
+            .withf_st(move |arg1| *arg1 == pcap)
+            .return_once_st(|_| ptr::null_mut());
+
         // Catch the unwind here instead of letting it leave the test. mockall skips its
         // checkpoint while a thread is panicking, so the expectations above would stay
         // registered for whichever test runs next to drop on the wrong thread.
@@ -1673,6 +1696,11 @@ mod tests {
         ctx.expect()
             .withf_st(move |arg1| *arg1 == pcap)
             .return_once_st(move |_| {});
+
+        let ctx = raw::pcap_file_context();
+        ctx.expect()
+            .withf_st(move |arg1| *arg1 == pcap)
+            .return_once_st(|_| ptr::null_mut());
 
         // Catch the unwind here instead of letting it leave the test. mockall skips its
         // checkpoint while a thread is panicking, so the expectations above would stay
